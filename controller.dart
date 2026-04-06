@@ -1,5 +1,15 @@
 class Controllers {
 
-  String? id;
+  String? ids;
 
+  int? id;
+
+  void setId(int value){
+    id = value;
+  }
+
+  int getId(){
+    return id!;
+  }
+  
 }
