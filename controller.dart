@@ -10,4 +10,6 @@ class Controllers {
     return id!;
   }
   
+  String? ids;
+
 }
